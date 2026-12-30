@@ -9,22 +9,22 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ivory: "#FAF7F2",
-        sand: "#F1EBE2",
-        oak: "#B08D57",
+        ivory: "#F7F5F0",
+        sand: "#E8E1D6",
+        oak: "#A68B6B",
         walnut: "#5C4433",
-        charcoal: "#2B2926",
-        stone: "#8A8378",
+        charcoal: "#292722",
+        stone: "#77766D",
         olive: "#6B705C",
-        bronze: "#A67C52",
+        bronze: "#A68B6B",
       },
       fontFamily: {
-        serif: ["var(--font-playfair)", "Georgia", "serif"],
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        serif: ["var(--font-cormorant)", "Georgia", "serif"],
+        sans: ["var(--font-manrope)", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        soft: "0 8px 30px rgba(43, 41, 38, 0.08)",
-        lift: "0 16px 48px rgba(43, 41, 38, 0.14)",
+        soft: "0 8px 30px rgba(41, 39, 34, 0.08)",
+        lift: "0 16px 48px rgba(41, 39, 34, 0.14)",
       },
     },
   },

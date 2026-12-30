@@ -70,7 +70,7 @@ export default function WhyChooseUs() {
                 <span className="flex h-12 w-12 items-center justify-center border border-oak/40 text-bronze">
                   <reason.icon className="h-5 w-5" strokeWidth={1.5} />
                 </span>
-                <h3 className="mt-5 font-serif text-lg text-charcoal">
+                <h3 className="mt-5 font-serif text-xl font-semibold text-charcoal">
                   {reason.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-stone">

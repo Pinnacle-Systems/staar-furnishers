@@ -17,7 +17,7 @@ export default function FinalCTA() {
         <div className="absolute inset-0 bg-charcoal/70" />
       </div>
       <div className="mx-auto max-w-3xl px-4 py-24 text-center sm:px-6 md:py-32">
-        <h2 className="font-serif text-4xl leading-tight text-ivory md:text-5xl">
+        <h2 className="font-serif text-4xl font-semibold leading-tight text-ivory md:text-5xl">
           Your Space. Your Style. <span className="italic text-sand">Your Furniture.</span>
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-ivory/85 md:text-lg">

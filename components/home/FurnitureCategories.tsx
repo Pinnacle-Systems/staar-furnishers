@@ -28,7 +28,7 @@ export default function FurnitureCategories() {
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-6 md:p-8">
-                  <h3 className="font-serif text-2xl text-charcoal">
+                  <h3 className="font-serif text-2xl font-semibold text-charcoal">
                     {category.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-stone">

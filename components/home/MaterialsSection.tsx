@@ -26,7 +26,7 @@ export default function MaterialsSection() {
                   />
                 </div>
                 <figcaption className="pt-4">
-                  <p className="font-serif text-base text-charcoal md:text-lg">
+                  <p className="font-serif text-lg font-semibold text-charcoal md:text-xl">
                     {material.name}
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-stone md:text-sm">

@@ -30,8 +30,7 @@ export const CATEGORIES: FurnitureCategory[] = [
     title: "Home Furniture",
     description:
       "Wardrobes, modular kitchens, TV units, beds, sofas and storage — designed around how you live.",
-    image:
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/cat-home.jpg",
     alt: "Custom sofa and living room furniture in a warm modern home interior",
     items: [
       "Custom wardrobes",
@@ -50,8 +49,7 @@ export const CATEGORIES: FurnitureCategory[] = [
     title: "Office Furniture",
     description:
       "Executive desks, workstations and meeting spaces built for focus, comfort and brand presence.",
-    image:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/cat-office.jpg",
     alt: "Modern office interior with custom executive desks and workstations",
     items: [
       "Executive desks",
@@ -69,8 +67,7 @@ export const CATEGORIES: FurnitureCategory[] = [
     title: "Commercial Furniture",
     description:
       "Retail displays, hospitality and clinic furniture that serves your customers and your space.",
-    image:
-      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/cat-commercial.jpg",
     alt: "Restaurant interior with custom tables and commercial seating",
     items: [
       "Retail display units",
@@ -151,8 +148,7 @@ export const PROJECTS: Project[] = [
     style: "Modern Minimal",
     description:
       "Floor-to-ceiling walnut wardrobe with soft-close doors and integrated lighting.",
-    image:
-      "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/proj-wardrobe.jpg",
     alt: "Sample project — contemporary custom wardrobe in walnut finish",
   },
   {
@@ -162,8 +158,7 @@ export const PROJECTS: Project[] = [
     style: "Contemporary",
     description:
       "Handleless matte kitchen with tall units and a compact breakfast ledge.",
-    image:
-      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/proj-kitchen.jpg",
     alt: "Sample project — modern modular kitchen with custom cabinetry",
   },
   {
@@ -173,8 +168,7 @@ export const PROJECTS: Project[] = [
     style: "Scandinavian",
     description:
       "Wall-length oak desk with open shelving and concealed cable management.",
-    image:
-      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/proj-home-office.jpg",
     alt: "Sample project — minimalist home office with custom oak desk",
   },
   {
@@ -184,8 +178,7 @@ export const PROJECTS: Project[] = [
     style: "Executive Classic",
     description:
       "Executive desk suite with matching storage and a formal meeting area.",
-    image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/proj-exec-office.jpg",
     alt: "Sample project — executive office with custom desks and storage",
   },
   {
@@ -195,8 +188,7 @@ export const PROJECTS: Project[] = [
     style: "Warm Contemporary",
     description:
       "Floating entertainment console in oak with fluted panels and display niches.",
-    image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/proj-tv-unit.jpg",
     alt: "Sample project — custom living room TV unit and media console",
   },
   {
@@ -206,8 +198,7 @@ export const PROJECTS: Project[] = [
     style: "Compact Modern",
     description:
       "Built-in bed with overhead storage and a fold-away study for a compact room.",
-    image:
-      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=1200&q=80",
+    image: "/cards/proj-bedroom.jpg",
     alt: "Sample project — space-saving custom bedroom furniture",
   },
 ];
@@ -251,57 +242,49 @@ export const MATERIALS: MaterialOption[] = [
   {
     name: "Natural Oak",
     note: "Warm, open grain that ages beautifully in living spaces.",
-    image:
-      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80",
+    image: "/cards/proj-home-office.jpg",
     alt: "Natural oak wood furniture surface close-up",
   },
   {
     name: "Walnut Wood",
     note: "Rich, deep tones for statement pieces and executive spaces.",
-    image:
-      "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=800&q=80",
+    image: "/cards/proj-wardrobe.jpg",
     alt: "Dark walnut wood interior close-up",
   },
   {
     name: "Matte White",
     note: "Clean and calm — a versatile base for any palette.",
-    image:
-      "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80",
+    image: "/cards/proj-kitchen.jpg",
     alt: "Matte white furniture and minimal interior",
   },
   {
     name: "Charcoal & Black",
     note: "Grounding depth for dramatic, architectural interiors.",
-    image:
-      "https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80",
+    image: "/cards/proj-exec-office.jpg",
     alt: "Charcoal and black furniture interior close-up",
   },
   {
     name: "Neutral Beige",
     note: "Soft, earthy hues that blend seamlessly with textiles.",
-    image:
-      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80",
+    image: "/cards/proj-bedroom.jpg",
     alt: "Neutral beige bedroom furniture close-up",
   },
   {
     name: "Contemporary Laminates",
     note: "Durable, low-maintenance surfaces in a wide range of looks.",
-    image:
-      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80",
+    image: "/cards/cat-office.jpg",
     alt: "Contemporary laminate kitchen surfaces close-up",
   },
   {
     name: "Textured Finishes",
     note: "Fluted, grooved and tactile surfaces that catch the light.",
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+    image: "/cards/proj-tv-unit.jpg",
     alt: "Textured finish furniture detail close-up",
   },
   {
     name: "Modern Metal Accents",
     note: "Slim metal frames and details for a crisp, modern edge.",
-    image:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+    image: "/cards/cat-commercial.jpg",
     alt: "Modern metal accent furniture detail close-up",
   },
 ];

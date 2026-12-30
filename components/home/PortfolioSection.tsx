@@ -79,7 +79,7 @@ export default function PortfolioSection() {
                 </div>
                 <div className="p-6">
                   <div className="flex items-baseline justify-between gap-3">
-                    <h3 className="font-serif text-xl text-charcoal">
+                    <h3 className="font-serif text-2xl font-semibold text-charcoal">
                       {project.title}
                     </h3>
                     <span className="shrink-0 text-xs uppercase tracking-wider text-bronze">

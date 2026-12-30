@@ -12,7 +12,7 @@ export default function ProcessSection() {
           description="A clear, four-step process so you always know what happens next — from first conversation to final fitting."
         />
         {/* eyebrow color override for dark bg */}
-        <style>{`#process .text-bronze{color:#B08D57}`}</style>
+        <style>{`#process .text-bronze{color:#A68B6B}`}</style>
 
         <ol className="relative grid gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {/* Connecting line on desktop */}
@@ -23,11 +23,11 @@ export default function ProcessSection() {
           {PROCESS_STEPS.map((step, i) => (
             <Reveal key={step.step} delay={i * 0.1}>
               <li className="relative flex gap-5 lg:flex-col lg:gap-0">
-                <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-oak bg-charcoal font-serif text-xl text-oak">
+                <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-oak bg-charcoal font-serif text-2xl font-semibold text-oak">
                   {step.step}
                 </div>
                 <div className="lg:mt-6">
-                  <h3 className="font-serif text-xl text-ivory">{step.title}</h3>
+                  <h3 className="font-serif text-2xl font-semibold text-ivory">{step.title}</h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-ivory/70">
                     {step.description}
                   </p>

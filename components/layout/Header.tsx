@@ -11,12 +11,11 @@ import { ButtonLink } from "@/components/ui/Button";
 function Logo() {
   return (
     <Link href="#home" className="flex items-center gap-2.5" aria-label={`${BRAND_NAME} — home`}>
-      <span className="flex h-9 w-9 items-center justify-center bg-charcoal font-serif text-lg text-oak">
-        A
-      </span>
-      <span className="font-serif text-xl tracking-wide text-charcoal">
-        {BRAND_NAME}
-      </span>
+      <img
+        src="/logo.jpg"
+        alt={BRAND_NAME}
+        className="h-10 w-auto object-contain md:h-12"
+      />
     </Link>
   );
 }
@@ -61,7 +60,7 @@ export default function Header() {
               <li key={link.label}>
                 <Link
                   href={link.href}
-                  className="text-sm text-charcoal/80 transition-colors hover:text-charcoal"
+                  className="text-sm font-medium text-charcoal/80 transition-colors hover:text-charcoal"
                 >
                   {link.label}
                 </Link>

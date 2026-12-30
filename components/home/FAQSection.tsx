@@ -29,7 +29,7 @@ export default function FAQSection() {
                     aria-controls={`faq-panel-${i}`}
                     className="flex w-full items-center justify-between gap-4 py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-oak"
                   >
-                    <span className="font-serif text-lg text-charcoal">
+                    <span className="font-serif text-xl font-semibold text-charcoal">
                       {faq.q}
                     </span>
                     <ChevronDown

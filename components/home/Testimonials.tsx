@@ -24,7 +24,7 @@ export default function Testimonials() {
                   {t.quote}
                 </blockquote>
                 <figcaption className="mt-6 border-t border-charcoal/10 pt-4">
-                  <p className="font-serif text-base text-charcoal">{t.name}</p>
+                  <p className="font-serif text-lg font-semibold text-charcoal">{t.name}</p>
                   <p className="mt-0.5 text-xs uppercase tracking-wider text-bronze">
                     {t.projectType}
                   </p>

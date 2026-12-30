@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
-            <p className="font-serif text-2xl text-ivory">{BRAND_NAME}</p>
+            <p className="font-serif text-2xl font-semibold text-ivory">{BRAND_NAME}</p>
             <p className="mt-4 text-sm leading-relaxed">
               Custom furniture designed and manufactured for homes, offices, and
               commercial spaces — made to your dimensions, style, and budget.
